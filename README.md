@@ -1,4 +1,22 @@
-# 📘 Dokumentasi Routing Backend – Laravel Artikel App
+# 📘 Dokumentasi Frontend – Laravel Artikel App
+
+## Halaman Publik
+<img width="1339" height="672" alt="image" src="https://github.com/user-attachments/assets/cff07f9e-7441-47da-a1a1-4b0ad630fc2d" />
+
+## Halaman Detail Artikel
+<img width="1342" height="671" alt="image" src="https://github.com/user-attachments/assets/fa44c262-0bf3-4c2e-830d-45449df57fd2" />
+
+## Halaman Login
+<img width="1358" height="667" alt="image" src="https://github.com/user-attachments/assets/44117ed2-19f7-4db6-baa1-054ecd781dac" />
+
+## Halaman Dashboard Admin
+<img width="1364" height="669" alt="image" src="https://github.com/user-attachments/assets/a65412b7-2fc3-42df-8b4f-899601825aa0" />
+
+## Halaman Daftar Artikel
+<img width="1366" height="675" alt="image" src="https://github.com/user-attachments/assets/4bac3556-492a-4cc6-b4ba-dd6617a893e8" />
+
+## Halaman Daftar Kategori
+<img width="1364" height="675" alt="image" src="https://github.com/user-attachments/assets/497988f7-41c1-483d-989f-e466b7bfc399" />
 
 
 ## ⚙️ Instalasi & Setup
@@ -29,79 +47,4 @@ npm run dev
 php artisan serve
 ```
 
-## 🔐 Authentication Routes
-
-| Method | URI               | Controller             | Keterangan             |
-|--------|-------------------|------------------------|------------------------|
-| GET    | /auth/login       | AuthController@showLoginForm | Menampilkan form login |
-| POST   | /auth/login       | AuthController@login   | Memproses login        |
-| GET    | /auth/register    | AuthController@showRegisterForm | Menampilkan form registrasi |
-| POST   | /auth/register    | AuthController@register | Memproses registrasi   |
-| POST   | /auth/logout      | AuthController@logout  | Logout user            |
-
----
-
-## 🏠 Public Route
-
-| Method | URI     | Keterangan        |
-|--------|---------|-------------------|
-| GET    | /       | Halaman Home (umum) |
-
----
-
-## 🔒 Protected Routes (Hanya untuk user yang sudah login)
-
-Semua rute di bawah ini menggunakan middleware `auth`.
-
-### 📊 Dashboard
-
-| Method | URI         | Controller       | Keterangan        |
-|--------|-------------|------------------|-------------------|
-| GET    | /dashboard  | - (Closure)      | Halaman dashboard |
-
----
-
-### 📰 Artikel (Resource)
-
-| Method | URI                 | Controller               | Keterangan                  |
-|--------|---------------------|--------------------------|-----------------------------|
-| GET    | /artikels           | ArtikelController@index  | Daftar artikel              |
-| GET    | /artikels/create    | ArtikelController@create | Form tambah artikel         |
-| POST   | /artikels           | ArtikelController@store  | Simpan artikel              |
-| GET    | /artikels/{id}      | ArtikelController@show   | Lihat detail artikel        |
-| GET    | /artikels/{id}/edit | ArtikelController@edit   | Edit artikel                |
-| PUT    | /artikels/{id}      | ArtikelController@update | Update artikel              |
-| DELETE | /artikels/{id}      | ArtikelController@destroy| Hapus artikel               |
-
----
-
-### 🗂️ Kategori (Resource)
-
-| Method | URI                    | Controller                | Keterangan                  |
-|--------|------------------------|---------------------------|-----------------------------|
-| GET    | /kategoris             | KategoriController@index  | Daftar kategori             |
-| GET    | /kategoris/create      | KategoriController@create | Form tambah kategori        |
-| POST   | /kategoris             | KategoriController@store  | Simpan kategori             |
-| GET    | /kategoris/{id}        | KategoriController@show   | Lihat detail kategori       |
-| GET    | /kategoris/{id}/edit   | KategoriController@edit   | Edit kategori               |
-| PUT    | /kategoris/{id}        | KategoriController@update | Update kategori             |
-| DELETE | /kategoris/{id}        | KategoriController@destroy| Hapus kategori              |
-
----
-
-### 👤 Users (Resource)
-
-| Method | URI                 | Controller             | Keterangan                  |
-|--------|---------------------|------------------------|-----------------------------|
-| GET    | /users              | UserController@index   | Daftar user                 |
-| GET    | /users/create       | UserController@create  | Form tambah user            |
-| POST   | /users              | UserController@store   | Simpan user                 |
-| GET    | /users/{id}         | UserController@show    | Lihat detail user           |
-| GET    | /users/{id}/edit    | UserController@edit    | Edit user                   |
-| PUT    | /users/{id}         | UserController@update  | Update user                 |
-| DELETE | /users/{id}         | UserController@destroy | Hapus user                  |
-
----
-
-## 📎 Catatan Tambahan
 
